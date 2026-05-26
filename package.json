@@ -26,17 +26,17 @@
   },
   "homepage": "https://github.com/KonvuTeam/konvu-github-action#readme",
   "dependencies": {
-    "@actions/core": "^1.10.1",
-    "@actions/exec": "^1.1.1",
-    "@actions/tool-cache": "^2.0.1",
-    "axios": "^1.12.0"
+    "@actions/core": "^2.0.3",
+    "@actions/exec": "^2.0.0",
+    "@actions/tool-cache": "^3.0.1",
+    "axios": "^1.16.1"
   },
   "devDependencies": {
-    "@types/node": "^20.14.10",
-    "@vercel/ncc": "^0.38.1",
-    "husky": "^9.1.0",
-    "prettier": "^3.3.2",
+    "@types/node": "^25.9.0",
+    "@vercel/ncc": "^0.38.4",
+    "husky": "^9.1.7",
+    "prettier": "^3.8.3",
     "ts-node": "^10.9.2",
-    "typescript": "^5.5.3"
+    "typescript": "^6.0.3"
   }
 }
